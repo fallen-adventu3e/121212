@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "category": "misc", "pattern": [" A ", "BSC", " D "], "key": {"A": "godshard:masion_skull", "B": "godshard:void_disc", "S": "godshard:god_shard", "C": "godshard:wither_amethyst", "D": "godshard:abyss_echo"}, "result": {"id": "godshard:masion_totem", "count": 1}}
